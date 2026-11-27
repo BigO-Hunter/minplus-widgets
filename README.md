@@ -98,7 +98,7 @@ primaries stand on the standard axiom set.
 ### Mathlib-PR candidates
 
 The sibling lemma-library placement analysis
-([darkhipo/lemma-library, `docs/PLACEMENT.md`](https://github.com/darkhipo/lemma-library/blob/main/docs/PLACEMENT.md))
+([BigO-Hunter/lemma-library, `docs/PLACEMENT.md`](https://github.com/BigO-Hunter/lemma-library/blob/main/docs/PLACEMENT.md))
 covers the campaign's Mathlib-candidacy methodology; it touched these min-plus
 families only lightly, so here is the direct note without duplicating its
 ranking machinery:
